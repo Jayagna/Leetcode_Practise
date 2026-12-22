@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/Jayagna/Leetcode_Practise/tree/master/0001-two-sum) |
+| [0036-valid-sudoku](https://github.com/Jayagna/Leetcode_Practise/tree/master/0036-valid-sudoku) |
 | [0041-first-missing-positive](https://github.com/Jayagna/Leetcode_Practise/tree/master/0041-first-missing-positive) |
 | [0049-group-anagrams](https://github.com/Jayagna/Leetcode_Practise/tree/master/0049-group-anagrams) |
 | [0076-minimum-window-substring](https://github.com/Jayagna/Leetcode_Practise/tree/master/0076-minimum-window-substring) |
@@ -49,6 +50,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0015-3sum](https://github.com/Jayagna/Leetcode_Practise/tree/master/0015-3sum) |
 | [0027-remove-element](https://github.com/Jayagna/Leetcode_Practise/tree/master/0027-remove-element) |
 | [0033-search-in-rotated-sorted-array](https://github.com/Jayagna/Leetcode_Practise/tree/master/0033-search-in-rotated-sorted-array) |
+| [0036-valid-sudoku](https://github.com/Jayagna/Leetcode_Practise/tree/master/0036-valid-sudoku) |
 | [0039-combination-sum](https://github.com/Jayagna/Leetcode_Practise/tree/master/0039-combination-sum) |
 | [0040-combination-sum-ii](https://github.com/Jayagna/Leetcode_Practise/tree/master/0040-combination-sum-ii) |
 | [0041-first-missing-positive](https://github.com/Jayagna/Leetcode_Practise/tree/master/0041-first-missing-positive) |
@@ -219,6 +221,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Matrix
 |  |
 | ------- |
+| [0036-valid-sudoku](https://github.com/Jayagna/Leetcode_Practise/tree/master/0036-valid-sudoku) |
 | [0079-word-search](https://github.com/Jayagna/Leetcode_Practise/tree/master/0079-word-search) |
 | [0200-number-of-islands](https://github.com/Jayagna/Leetcode_Practise/tree/master/0200-number-of-islands) |
 | [0994-rotting-oranges](https://github.com/Jayagna/Leetcode_Practise/tree/master/0994-rotting-oranges) |
