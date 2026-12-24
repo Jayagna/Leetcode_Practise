@@ -54,6 +54,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0039-combination-sum](https://github.com/Jayagna/Leetcode_Practise/tree/master/0039-combination-sum) |
 | [0040-combination-sum-ii](https://github.com/Jayagna/Leetcode_Practise/tree/master/0040-combination-sum-ii) |
 | [0041-first-missing-positive](https://github.com/Jayagna/Leetcode_Practise/tree/master/0041-first-missing-positive) |
+| [0042-trapping-rain-water](https://github.com/Jayagna/Leetcode_Practise/tree/master/0042-trapping-rain-water) |
 | [0046-permutations](https://github.com/Jayagna/Leetcode_Practise/tree/master/0046-permutations) |
 | [0049-group-anagrams](https://github.com/Jayagna/Leetcode_Practise/tree/master/0049-group-anagrams) |
 | [0078-subsets](https://github.com/Jayagna/Leetcode_Practise/tree/master/0078-subsets) |
@@ -111,6 +112,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/Jayagna/Leetcode_Practise/tree/master/0020-valid-parentheses) |
+| [0042-trapping-rain-water](https://github.com/Jayagna/Leetcode_Practise/tree/master/0042-trapping-rain-water) |
 | [0232-implement-queue-using-stacks](https://github.com/Jayagna/Leetcode_Practise/tree/master/0232-implement-queue-using-stacks) |
 | [0394-decode-string](https://github.com/Jayagna/Leetcode_Practise/tree/master/0394-decode-string) |
 | [0682-baseball-game](https://github.com/Jayagna/Leetcode_Practise/tree/master/0682-baseball-game) |
@@ -197,6 +199,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0011-container-with-most-water](https://github.com/Jayagna/Leetcode_Practise/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/Jayagna/Leetcode_Practise/tree/master/0015-3sum) |
 | [0027-remove-element](https://github.com/Jayagna/Leetcode_Practise/tree/master/0027-remove-element) |
+| [0042-trapping-rain-water](https://github.com/Jayagna/Leetcode_Practise/tree/master/0042-trapping-rain-water) |
 | [0125-valid-palindrome](https://github.com/Jayagna/Leetcode_Practise/tree/master/0125-valid-palindrome) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Jayagna/Leetcode_Practise/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0295-find-median-from-data-stream](https://github.com/Jayagna/Leetcode_Practise/tree/master/0295-find-median-from-data-stream) |
@@ -231,6 +234,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0042-trapping-rain-water](https://github.com/Jayagna/Leetcode_Practise/tree/master/0042-trapping-rain-water) |
 | [0070-climbing-stairs](https://github.com/Jayagna/Leetcode_Practise/tree/master/0070-climbing-stairs) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Jayagna/Leetcode_Practise/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0131-palindrome-partitioning](https://github.com/Jayagna/Leetcode_Practise/tree/master/0131-palindrome-partitioning) |
@@ -303,4 +307,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0347-top-k-frequent-elements](https://github.com/Jayagna/Leetcode_Practise/tree/master/0347-top-k-frequent-elements) |
+## Monotonic Stack
+|  |
+| ------- |
+| [0042-trapping-rain-water](https://github.com/Jayagna/Leetcode_Practise/tree/master/0042-trapping-rain-water) |
 <!---LeetCode Topics End-->
