@@ -62,6 +62,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Jayagna/Leetcode_Practise/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0128-longest-consecutive-sequence](https://github.com/Jayagna/Leetcode_Practise/tree/master/0128-longest-consecutive-sequence) |
 | [0139-word-break](https://github.com/Jayagna/Leetcode_Practise/tree/master/0139-word-break) |
+| [0150-evaluate-reverse-polish-notation](https://github.com/Jayagna/Leetcode_Practise/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/Jayagna/Leetcode_Practise/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0162-find-peak-element](https://github.com/Jayagna/Leetcode_Practise/tree/master/0162-find-peak-element) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Jayagna/Leetcode_Practise/tree/master/0167-two-sum-ii-input-array-is-sorted) |
@@ -113,6 +114,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0020-valid-parentheses](https://github.com/Jayagna/Leetcode_Practise/tree/master/0020-valid-parentheses) |
 | [0042-trapping-rain-water](https://github.com/Jayagna/Leetcode_Practise/tree/master/0042-trapping-rain-water) |
+| [0150-evaluate-reverse-polish-notation](https://github.com/Jayagna/Leetcode_Practise/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0155-min-stack](https://github.com/Jayagna/Leetcode_Practise/tree/master/0155-min-stack) |
 | [0232-implement-queue-using-stacks](https://github.com/Jayagna/Leetcode_Practise/tree/master/0232-implement-queue-using-stacks) |
 | [0394-decode-string](https://github.com/Jayagna/Leetcode_Practise/tree/master/0394-decode-string) |
@@ -180,6 +182,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/Jayagna/Leetcode_Practise/tree/master/0070-climbing-stairs) |
+| [0150-evaluate-reverse-polish-notation](https://github.com/Jayagna/Leetcode_Practise/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0973-k-closest-points-to-origin](https://github.com/Jayagna/Leetcode_Practise/tree/master/0973-k-closest-points-to-origin) |
 ## Geometry
 |  |
