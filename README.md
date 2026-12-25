@@ -113,6 +113,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0020-valid-parentheses](https://github.com/Jayagna/Leetcode_Practise/tree/master/0020-valid-parentheses) |
 | [0042-trapping-rain-water](https://github.com/Jayagna/Leetcode_Practise/tree/master/0042-trapping-rain-water) |
+| [0155-min-stack](https://github.com/Jayagna/Leetcode_Practise/tree/master/0155-min-stack) |
 | [0232-implement-queue-using-stacks](https://github.com/Jayagna/Leetcode_Practise/tree/master/0232-implement-queue-using-stacks) |
 | [0394-decode-string](https://github.com/Jayagna/Leetcode_Practise/tree/master/0394-decode-string) |
 | [0682-baseball-game](https://github.com/Jayagna/Leetcode_Practise/tree/master/0682-baseball-game) |
@@ -121,6 +122,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Design
 |  |
 | ------- |
+| [0155-min-stack](https://github.com/Jayagna/Leetcode_Practise/tree/master/0155-min-stack) |
 | [0232-implement-queue-using-stacks](https://github.com/Jayagna/Leetcode_Practise/tree/master/0232-implement-queue-using-stacks) |
 | [0295-find-median-from-data-stream](https://github.com/Jayagna/Leetcode_Practise/tree/master/0295-find-median-from-data-stream) |
 | [0703-kth-largest-element-in-a-stream](https://github.com/Jayagna/Leetcode_Practise/tree/master/0703-kth-largest-element-in-a-stream) |
