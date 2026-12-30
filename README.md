@@ -78,6 +78,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0560-subarray-sum-equals-k](https://github.com/Jayagna/Leetcode_Practise/tree/master/0560-subarray-sum-equals-k) |
 | [0621-task-scheduler](https://github.com/Jayagna/Leetcode_Practise/tree/master/0621-task-scheduler) |
 | [0682-baseball-game](https://github.com/Jayagna/Leetcode_Practise/tree/master/0682-baseball-game) |
+| [0704-binary-search](https://github.com/Jayagna/Leetcode_Practise/tree/master/0704-binary-search) |
 | [0739-daily-temperatures](https://github.com/Jayagna/Leetcode_Practise/tree/master/0739-daily-temperatures) |
 | [0853-car-fleet](https://github.com/Jayagna/Leetcode_Practise/tree/master/0853-car-fleet) |
 | [0973-k-closest-points-to-origin](https://github.com/Jayagna/Leetcode_Practise/tree/master/0973-k-closest-points-to-origin) |
@@ -145,6 +146,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/Jayagna/Leetcode_Practise/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0162-find-peak-element](https://github.com/Jayagna/Leetcode_Practise/tree/master/0162-find-peak-element) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Jayagna/Leetcode_Practise/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0704-binary-search](https://github.com/Jayagna/Leetcode_Practise/tree/master/0704-binary-search) |
 ## Greedy
 |  |
 | ------- |
